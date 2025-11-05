@@ -1,0 +1,31 @@
+body{
+    background-image: url('hatter.jpg');
+}
+table{
+    width: 1000px;
+    margin:25px auto;
+    border-collapse: collapse;
+}
+th{
+    background-color: chocolate;
+    border-bottom: 2px solid black;
+}
+.logo{
+    width: 100px;
+}
+td{
+    background-color: rgb(198, 152, 66);
+}
+.balra{
+    text-align: left;
+}
+.menu{
+    background-color: rgb(232, 175, 78);
+    border-right: 2px solid black;
+}
+.menu ul{
+    list-style-type: none;
+}
+.cikk{
+    width: 800px;
+}
